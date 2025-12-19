@@ -1,0 +1,2 @@
+# GNN_NL2SQL
+图神经网络实现NL2SQL
