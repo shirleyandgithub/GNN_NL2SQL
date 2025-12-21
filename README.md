@@ -1,5 +1,8 @@
 
-<p>基于RAT-SQL + GNN架构的Text-to-SQL模型，专门用于将自然语言问题转换为SQL查询语句。</p><br><br><br>
+<p>这段代码实现了一个基于RAT-SQL + GNN架构的Text-to-SQL模型，专门用于将自然语言问题转换为SQL查询语句。<br>
+使用图神经网络建模数据库schema中列之间的关系, 端到端训练。
+</p><br><br><br>
+
 
 
 **<p>示例结果：<br>**
